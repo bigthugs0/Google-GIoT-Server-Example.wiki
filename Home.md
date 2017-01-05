@@ -24,4 +24,3 @@ https://developer.android.com/things/preview/download.html
 
 you can connect the hardware to Test this example as shown below
 
-![](http://imgur.com/a/r48w7)
